@@ -1,0 +1,215 @@
+#poll{
+    position: absolute;
+    background-image: url(image/lady.jpg);
+    height: 100%;
+    width: 100%;
+    left: 0%;
+    top: 0%;
+    background-size: cover;
+
+
+}
+#text{
+    position: absolute;
+    top: 20%;
+    left: 20%;
+}
+#ban{
+    position: absolute;
+    color: red;
+    font-weight: bold;
+    font-size: 25px;
+}
+#dkk{
+    position: absolute;
+    left: 89%;
+    width: 70px;
+    top: 10%;
+}
+#you{
+    position: absolute;
+    background-color: brown;
+    height: 60%;
+    width: 20%;
+    left: 77%;
+    top: 19%;
+    border-radius: 7%;
+}
+#int{
+    position: absolute;
+   color: white;
+   left: 10%;
+}
+#sell{
+    position: absolute;
+    top: 15%;
+    left: 10%;
+    outline: none;
+    text-decoration: none;
+}
+#kill{
+    position: absolute;
+    top: 15%;
+    left: 65%;
+    outline: none;
+    text-decoration: none;
+}
+#check{
+    position: absolute;
+    top: 30%;
+    color: white;
+}
+#lop{
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    color: white;
+}
+#rat{
+    position: absolute;
+    top: 40%;
+    left: 7%;
+    background-color: brown;
+   width: 80%;
+    outline: none;
+    padding: 9px;
+    border-radius: 10px;
+}
+#qqq{
+    position: absolute;
+    top: 50%;
+    left: 9%;
+    font-size: small;
+}
+#rem{
+    position: absolute;
+     top: 60%;
+     color: white;
+}
+#nnn{
+    position: absolute;
+    top: 60%;
+    left:10% ;
+    color: white;
+}
+#van{
+    position: absolute;
+    top: 70%;
+    width: 85%;
+    left: 10%;
+    padding: 9px;
+    border-radius: 10px;
+    background-color: rgb(219, 22, 22);
+    outline: none;
+}
+#koo{
+    position: absolute;
+    top: 83%;
+    left: 15%;
+    color: white;
+    text-decoration: none;
+}
+#lll{
+    position: absolute;
+    top:89% ;
+    left: 10%;
+    width: 85%;
+    background-color: rgb(58, 8, 8);
+    outline: none;
+    padding: 9px;
+  }
+  #tol{
+    position: absolute;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 14%;
+    width: 100%;
+    left: 0%;
+    
+    
+  }
+  #egg{
+    position: absolute;
+    background-color: rgba(0, 0, 0,0.3);
+    height: 87%;
+    width: 25%;
+    left: 15%;
+    top: 10%;
+    border-radius: 10px;
+  }
+  #opp{
+    position: absolute;
+    background-color: rgba(0, 0, 0,0.3);
+    height: 100%;
+    width: 95%;
+    left: 110%;
+    top: 3%;
+    border-radius: 10px;
+  }
+  #ben{
+    position: absolute;
+    background-color: rgba(0, 0, 0,0.3);
+    height: 95%;
+    width: 95%;
+    left: 110%;
+    top: 2%;
+    border-radius: 10px;
+  }
+  #giwa{
+    position: absolute;
+    height:80% ;
+    left: 5%;
+    top: 5%;
+    outline: none;
+    border-radius: 50%;
+    background-size: cover;
+  }
+  #ade{
+    position: absolute;
+    height:80% ;
+    left: 5%;
+    top: 5%;
+    outline: none;
+    border-radius: 50%;
+    background-size: cover;
+  }
+  #tor{
+    position: absolute;
+    height:80% ;
+    left: 5%;
+    top: 5%;
+    outline: none;
+    border-radius: 50%;
+    background-size: cover;
+  }
+  
+  #XXX{
+    position: absolute;
+    height: 80%;
+    left: 30%;
+       top: 1%;
+    color: white;
+    font-size: small;
+  }
+  #dacy{
+    position: absolute;
+    height: 80%;
+    left: 30%;
+    top: 1%;
+    color: white;
+    font-size: small;
+  }
+  #percy{
+    position: absolute;
+    height: 80%;
+    left: 30%;
+    top: 1%;
+    color: white;
+    font-size: small;
+  }
+  
+
+
+
+
+
